@@ -1,0 +1,17 @@
+{
+  "name": "serial-nft-minter",
+  "version": "1.0.0",
+  "description": "Read serial data and mint NFT on StarkNet",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy.js"
+  },
+  "dependencies": {
+    "serialport": "^12.0.0",
+    "axios": "^1.6.0",
+    "@pinata/sdk": "^2.1.0",
+    "starknet": "^6.11.0",
+    "dotenv": "^16.3.1"
+  }
+}

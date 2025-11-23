@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "variant": {
+    "type": "open_zeppelin",
+    "version": 1,
+    "public_key": "0x7d50d3dff38f948ba7be2ea321303bc22b49a25251ccf6b70e60709d383a711",
+    "legacy": false
+  },
+  "deployment": {
+    "status": "undeployed",
+    "class_hash": "0x5b4b537eaa2399e3aa99c4e2e0208ebd6c71bc1467938cd52c798c601e43564",
+    "salt": "0x7a62869b19d15bd8f0b1f3cd80b7eca2d241b9bc0667251b5d6e1798e11df91"
+  }
+}
